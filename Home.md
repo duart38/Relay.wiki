@@ -16,4 +16,4 @@ Relay can:
 
 
 # Links
-[Building and understanding moidels](https://github.com/duart38/Relay/wiki/Models)
+[Building and understanding models](https://github.com/duart38/Relay/wiki/Models)
